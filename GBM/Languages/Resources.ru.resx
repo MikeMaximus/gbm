@@ -170,7 +170,7 @@
     <value>Выберите значок для [PARAM]</value>
   </data>
   <data name="frmMain_ConfirmBackup" xml:space="preserve">
-    <value>Вы хотите создать резервную копию данных [PARAM]?</value>
+    <value>Вы хотите создать резервную копию данных [PARAM]?[BR][BR]Отмена, чтобы восстановить последнюю резервную копию.</value>
   </data>
   <data name="frmMain_ConfirmMonitorCancel" xml:space="preserve">
     <value>Вы хотите отменить мониторинг [PARAM]?[BR][BR]Внимание: При отмене мониторинга время сеанса не сохраняется.</value>

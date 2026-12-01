@@ -169,7 +169,7 @@
     <value>选择[PARAM]的图标</value>
   </data>
   <data name="frmMain_ConfirmBackup" xml:space="preserve">
-    <value>是否要从[PARAM]备份数据？</value>
+    <value>是否要从[PARAM]备份数据？[BR][BR]取消以恢复最新备份。</value>
   </data>
   <data name="frmMain_ConfirmMonitorCancel" xml:space="preserve">
     <value>是否要取消对[PARAM]的监控？[BR][BR]警告：取消监控时，不会保存会话时间。</value>

@@ -169,7 +169,7 @@
     <value>Choose icon for [PARAM]</value>
   </data>
   <data name="frmMain_ConfirmBackup" xml:space="preserve">
-    <value>Do you wish to backup data from [PARAM]?</value>
+    <value>Do you wish to backup data from [PARAM]?[BR][BR]Cancel to restore your latest backup.</value>
   </data>
   <data name="frmMain_ConfirmMonitorCancel" xml:space="preserve">
     <value>Do you wish to cancel the monitoring of [PARAM]?[BR][BR]Warning: When monitoring is cancelled, session time is NOT saved.</value>

@@ -169,7 +169,7 @@
     <value>[PARAM]のアイコンを選択</value>
   </data>
   <data name="frmMain_ConfirmBackup" xml:space="preserve">
-    <value>[PARAM]からデータをバックアップしますか？</value>
+    <value>[PARAM]からデータをバックアップしますか？[BR][BR]最新のバックアップを復元するにはキャンセルしてください。</value>
   </data>
   <data name="frmMain_ConfirmMonitorCancel" xml:space="preserve">
     <value>[PARAM]の監視をキャンセルしますか？[BR][BR]警告: 監視がキャンセルされると、セッション時間は保存されません。</value>
@@ -2585,7 +2585,7 @@
     <value>セッショントラッキング機能を使用すると、最近プレイしたゲームをシステムトレイメニューから起動できるようになります。[BR][BR]セッショントラッキングを有効にしますか？</value>
   </data>
   <data name="frmMain_GameDetectedWithSessionTime" xml:space="preserve">
-    <value>[パラメータ][BR][パラメータ]</value>
+    <value>[PARAM][BR][PARAM]</value>
   </data>
   <data name="frmMain_gMonStripCollapseHideToolTip" xml:space="preserve">
     <value>クリックするとゲームリストパネルが非表示になります。</value>

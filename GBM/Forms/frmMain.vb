@@ -619,6 +619,7 @@ Public Class frmMain
 
     Private Sub RunBackup()
         Dim bDoBackup As Boolean
+        Dim oMsgResult As MsgBoxResult
         Dim oRootList As New List(Of clsGame)
         Dim oReadyList As New List(Of clsGame)
 
@@ -641,13 +642,19 @@ Public Class frmMain
                 If mgrSettings.DisableConfirmation Then
                     bDoBackup = True
                 Else
-                    If mgrCommon.ShowPriorityMessage(frmMain_ConfirmBackup, oProcess.GameInfo.Name, MsgBoxStyle.YesNo) = MsgBoxResult.Yes Then
+                    oMsgResult = mgrCommon.ShowPriorityMessage(frmMain_ConfirmBackup, oProcess.GameInfo.Name, MsgBoxStyle.YesNoCancel)
+
+                    If oMsgResult = MsgBoxResult.Yes Then
                         bDoBackup = True
                     Else
                         bDoBackup = False
                         UpdateLog(mgrCommon.FormatString(frmMain_ErrorBackupCancel, oProcess.GameInfo.Name), False)
                         SetLastAction(mgrCommon.FormatString(frmMain_ErrorBackupCancel, oProcess.GameInfo.CroppedName))
                         OperationEnded()
+                    End If
+
+                    If oMsgResult = MsgBoxResult.Cancel Then
+                        HandleQuickRestore()
                     End If
                 End If
             End If

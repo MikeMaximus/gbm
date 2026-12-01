@@ -574,7 +574,7 @@ Namespace My.Resources
         End Property
         
         '''<summary>
-        '''  Looks up a localized string similar to 2026-03-18T14:31:04
+        '''  Looks up a localized string similar to 2026-12-01T15:34:14
         '''.
         '''</summary>
         Friend ReadOnly Property BuildDate() As String
@@ -4629,7 +4629,7 @@ Namespace My.Resources
         End Property
         
         '''<summary>
-        '''  Looks up a localized string similar to Do you wish to backup data from [PARAM]?.
+        '''  Looks up a localized string similar to Do you wish to backup data from [PARAM]?[BR][BR]Cancel to restore your latest backup..
         '''</summary>
         Friend ReadOnly Property frmMain_ConfirmBackup() As String
             Get
