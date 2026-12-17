@@ -1,3 +1,6 @@
+**Support for Game Backup Monitor is ending, [v1.4.6](https://github.com/MikeMaximus/gbm/releases/tag/v1.4.6) will be the last release from this repository.**<br /><br />
+**Please see [here](https://mikemaximus.github.io/gbm-web/) for the full announcement.**
+
 # [Game Backup Monitor](https://mikemaximus.github.io/gbm-web/)
 
 ![Screenshot](https://mikemaximus.github.io/gbm-web/images/manual/manual_01.jpg)
